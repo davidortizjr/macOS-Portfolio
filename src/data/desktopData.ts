@@ -87,4 +87,5 @@ export const finderFiles: FinderFile[] = [
   pageEntry("boardbrew", "Boardbrew", "https://boardbrew.vercel.app/"),
   pageEntry("dwenas", "Dwenas", "https://dwenas.vercel.app/"),
   pageEntry("curator", "Curator", "https://curator-alpha.vercel.app/"),
+  pageEntry("flashy", "Flashy", "https://flashy-virid.vercel.app/"),
 ];
